@@ -107,7 +107,7 @@ httpx==0.28.1
     #   langgraph-sdk
     #   langsmith
     #   openai
-httpx-sse==0.4.1
+httpx-sse==0.4.3
     # via langchain-community
 huggingface-hub==1.31.0
     # via
