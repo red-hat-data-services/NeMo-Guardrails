@@ -719,8 +719,8 @@ srsly==2.5.5 ; python_full_version < '3.14' \
     #   thinc
     #   weasel
     # from https://packages.redhat.com/api/pypi/public-rhai/rhoai/3.6/cpu-ubi9/simple/
-starlette==1.10.0 \
-    --hash=sha256:eb469c1350344a5732ad0094fab503e12e1fe4aa70237a7797e64d3299604bc4
+starlette==1.11.2 \
+    --hash=sha256:fa8210b0dd0660119f8e7a064c42aba15ae4acbee383b14567fbbbfe8f35eefd
     # via
     #   nemoguardrails (pyproject.toml)
     #   fastapi
